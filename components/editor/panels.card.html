@@ -1,0 +1,37 @@
+<!-- @dsCard group="Editor" viewport="760x340" name="Panels & export" subtitle="PropertyPanel, ColorGrade, ExportProgress, MarkerStrip" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<style>body{margin:0;padding:20px;background:var(--bg)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.box{border:1px solid var(--border);border-radius:var(--radius-lg);padding:16px}</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+const { PropertyPanel, ColorGrade, ExportProgress, MarkerStrip } = window.Ds5071DesignSystem_2d9879;
+function Demo() {
+  const [marks] = React.useState([{ at: 62, len: 14 }, { at: 210, len: 18 }, { at: 388, len: 12 }]);
+  return (
+    <div className="grid">
+      <PropertyPanel eyebrow="Clip 2 of 5" title="Colour" onBack={() => {}} onConfirm={() => {}} style={{ border: '1px solid var(--border)', borderRadius: 'var(--radius-lg)' }}>
+        <ColorGrade onChange={() => {}} onReset={() => {}} />
+      </PropertyPanel>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+        <div className="box"><ExportProgress value={68} spec="1080p · 30fps" eta="about 40s left" /></div>
+        <div className="box">
+          <div style={{ font: 'var(--fw-bold) var(--fs-3xs)/1 var(--font-mono)', letterSpacing: 'var(--ls-widest)', textTransform: 'uppercase', color: 'var(--text-subtle)', marginBottom: 12 }}>Mark while watching</div>
+          <MarkerStrip duration={600} time={244} markers={marks} onMark={() => {}} />
+        </div>
+      </div>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+</script>
+</body>
+</html>

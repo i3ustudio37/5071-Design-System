@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Marketing Landing" description="5071 dark athletic landing page — hero, stats, CTA" -->
+<helmet>
+<script src="./ds-base.js"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700&family=Saira+Condensed:wght@600;700&family=JetBrains+Mono:wght@500;700&display=swap');
+</style>
+</helmet>
+
+<div style="min-height:100vh;background:var(--bg);color:var(--text);font-family:var(--font-sans);">
+
+  <header style="position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:18px 48px;border-bottom:1px solid var(--border);background:rgba(22,15,13,0.82);backdrop-filter:blur(10px);">
+    <x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Logo" variant="horizontal" tone="white" base="../.." hint-size="140px,26px"></x-import>
+    <nav style="display:flex;gap:30px;align-items:center;">
+      <a href="#" style="font:var(--fw-semibold) var(--fs-sm)/1 var(--font-sans);color:var(--text-muted);text-decoration:none;">Programs</a>
+      <a href="#" style="font:var(--fw-semibold) var(--fs-sm)/1 var(--font-sans);color:var(--text-muted);text-decoration:none;">Coaches</a>
+      <a href="#" style="font:var(--fw-semibold) var(--fs-sm)/1 var(--font-sans);color:var(--text-muted);text-decoration:none;">Pricing</a>
+      <x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Button" variant="secondary" size="sm" hint-size="72px,32px">Log in</x-import>
+      <x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Button" variant="primary" size="sm" uppercase="{{ true }}" hint-size="72px,32px">Join</x-import>
+    </nav>
+  </header>
+
+  <section style="position:relative;padding:92px 48px 72px;overflow:hidden;">
+    <div style="max-width:720px;position:relative;z-index:1;">
+      <div style="font:var(--fw-bold) var(--fs-2xs)/1 var(--font-mono);letter-spacing:var(--ls-widest);text-transform:uppercase;color:var(--accent);margin-bottom:20px;">Sports performance training</div>
+      <h1 style="font:var(--fw-bold) var(--fs-6xl)/0.92 var(--font-display);letter-spacing:var(--ls-tightest);color:var(--text);margin:0;">BUILT FOR THE<br>WORK. <span style="color:var(--accent);">NOT THE HYPE.</span></h1>
+      <p style="font:var(--fw-regular) var(--fs-lg)/1.55 var(--font-sans);color:var(--text-muted);margin:24px 0 0;max-width:560px;">Structured programs, real coaching, and metrics that hold you accountable. 5071 turns the hours you put in into progress you can see.</p>
+      <div style="display:flex;gap:14px;margin-top:36px;">
+        <x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Button" variant="primary" size="lg" uppercase="{{ true }}" icon-right="arrow-right" hint-size="200px,48px">Start training</x-import>
+        <x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Button" variant="secondary" size="lg" icon-left="play" hint-size="180px,48px">Watch the film</x-import>
+      </div>
+    </div>
+    <img src="../../assets/logo/logo-mark-white.png" style="position:absolute;right:-60px;top:40px;width:520px;opacity:0.05;pointer-events:none;">
+  </section>
+
+  <section style="display:grid;grid-template-columns:repeat(4,1fr);padding:0 48px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+    <div style="padding:30px 24px;">
+      <x-import component-from-global-scope="Ds5071DesignSystem_2d9879.StatTile" value="12,400" label="Athletes training" hint-size="140px,60px"></x-import>
+    </div>
+    <div style="padding:30px 24px;border-left:1px solid var(--border);">
+      <x-import component-from-global-scope="Ds5071DesignSystem_2d9879.StatTile" value="320" label="Coached programs" hint-size="140px,60px"></x-import>
+    </div>
+    <div style="padding:30px 24px;border-left:1px solid var(--border);">
+      <x-import component-from-global-scope="Ds5071DesignSystem_2d9879.StatTile" value="1.2M" label="Sessions logged" hint-size="140px,60px"></x-import>
+    </div>
+    <div style="padding:30px 24px;border-left:1px solid var(--border);">
+      <x-import component-from-global-scope="Ds5071DesignSystem_2d9879.StatTile" value="98" unit="%" label="Would recommend" hint-size="140px,60px"></x-import>
+    </div>
+  </section>
+
+  <section style="padding:48px;">
+    <div style="position:relative;overflow:hidden;border-radius:var(--radius-2xl);border:1px solid var(--border);background:linear-gradient(120deg,#2B2B29,#0E0E0D);padding:64px 56px;">
+      <div style="max-width:560px;position:relative;z-index:1;">
+        <h2 style="font:var(--fw-bold) var(--fs-5xl)/0.95 var(--font-display);letter-spacing:var(--ls-tight);color:var(--text);margin:0;">YOUR FIRST WEEK<br>IS ON US.</h2>
+        <p style="font:var(--fw-regular) var(--fs-lg)/1.5 var(--font-sans);color:var(--text-muted);margin:18px 0 0;">Full access to every program and your first coaching check-in. No card required.</p>
+        <div style="margin-top:30px;">
+          <x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Button" variant="primary" size="lg" uppercase="{{ true }}" icon-right="arrow-right" hint-size="220px,48px">Claim free week</x-import>
+        </div>
+      </div>
+      <img src="../../assets/logo/logo-mark-white.png" style="position:absolute;right:-40px;bottom:-80px;width:340px;opacity:0.06;">
+    </div>
+  </section>
+
+</div>
+</x-dc>
+</body>
+</html>

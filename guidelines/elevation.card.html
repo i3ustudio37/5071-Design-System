@@ -1,0 +1,17 @@
+<!-- @dsCard group="Spacing" viewport="700x180" name="Elevation" subtitle="Restrained neutral shadows + accent lift" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;padding:26px;background:var(--bg);display:flex;gap:22px;align-items:center;flex-wrap:wrap;}
+  .s{display:flex;flex-direction:column;align-items:center;gap:12px;}
+  .box{width:96px;height:60px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);}
+  .l{font:var(--fw-bold) 10px/1 var(--font-mono);color:var(--text-subtle);}
+</style></head>
+<body>
+  <div class="s"><div class="box" style="box-shadow:var(--shadow-sm)"></div><div class="l">SM</div></div>
+  <div class="s"><div class="box" style="box-shadow:var(--shadow-md)"></div><div class="l">MD</div></div>
+  <div class="s"><div class="box" style="box-shadow:var(--shadow-lg)"></div><div class="l">LG</div></div>
+  <div class="s"><div class="box" style="box-shadow:var(--shadow-xl)"></div><div class="l">XL</div></div>
+  <div class="s"><div class="box" style="box-shadow:var(--shadow-accent);border-color:var(--accent)"></div><div class="l" style="color:var(--accent)">ACCENT</div></div>
+</body></html>

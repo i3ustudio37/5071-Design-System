@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Video Editor" description="Mobile video editing screen: preview, transport, multi-track timeline and tool rail." -->
+<helmet><script src="./ds-base.js"></script><style>body{margin:0;background:#080807}</style></helmet>
+<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:var(--font-sans)">
+<div style="position:relative;width:390px;height:812px;background:var(--bg);border-radius:46px;border:10px solid #000;box-shadow:0 40px 90px rgba(0,0,0,.6);overflow:hidden">
+<div style="display:flex;flex-direction:column;height:100%">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:12px 26px 4px;height:44px;font:var(--fw-bold) var(--fs-xs)/1 var(--font-mono);color:var(--text);flex:0 0 auto"><span>9:41</span><span style="color:var(--text-muted)">5G</span></div>
+<div style="display:flex;align-items:center;gap:10px;padding:6px 12px 10px;flex:0 0 auto">
+<span style="font:var(--fw-semibold) var(--fs-sm)/1 var(--font-sans);color:var(--text)">{{ projectName }}</span>
+<span style="margin-left:auto"><x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Button" size="sm" uppercase="{{ true }}" hint-size="86px,32px">Export</x-import></span>
+</div>
+<div style="position:relative;height:300px;background:#0A0A09;display:flex;align-items:center;justify-content:center;flex:0 0 auto">
+<div style="position:relative;height:100%;aspect-ratio:9 / 16;background:#2F2F2C;display:flex;align-items:center;justify-content:center">
+<span style="font:var(--fw-bold) var(--fs-3xs)/1 var(--font-mono);letter-spacing:var(--ls-widest);text-transform:uppercase;color:rgba(255,255,255,.22)">Preview</span>
+</div>
+<span style="position:absolute;top:10px;left:12px;padding:3px 7px;border-radius:var(--radius-xs);background:rgba(8,8,7,.72);font:var(--fw-bold) 9px/1.4 var(--font-mono);letter-spacing:var(--ls-widest);color:var(--text-muted)">9:16</span>
+</div>
+<div style="padding:8px 12px 0"><x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Transport" playing="{{ playing }}" current="00:09" total="00:22" onPlay="{{ togglePlay }}" onStepBack="{{ noop }}" onStepForward="{{ noop }}" onUndo="{{ noop }}" onRedo="{{ noop }}" hint-size="100%,44px"></x-import></div>
+<div style="flex:1;min-height:0;display:flex;align-items:flex-end">
+<x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Timeline" duration="{{ 22 }}" pxPerSec="{{ 20 }}" time="{{ 9 }}" timeLabel="00:09" padStart="{{ 30 }}" style="width:100%" hint-size="100%,150px">
+<x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Track" kind="video" onAdd="{{ noop }}" hint-size="100%,56px">
+<x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Clip" kind="video" label="Warm-up" duration="0:06" width="{{ 118 }}" hint-size="118px,56px"></x-import>
+<x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Clip" kind="video" label="Set 1" duration="0:08" width="{{ 156 }}" selected="{{ true }}" hint-size="156px,56px"></x-import>
+<x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Clip" kind="video" label="Set 2" duration="0:05" width="{{ 96 }}" hint-size="96px,56px"></x-import>
+</x-import>
+<x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Track" kind="audio" hint-size="100%,32px">
+<x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Clip" kind="audio" width="{{ 260 }}" hint-size="260px,32px"></x-import>
+</x-import>
+<x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Track" kind="text" hint-size="100%,26px">
+<x-import component-from-global-scope="Ds5071DesignSystem_2d9879.Clip" kind="text" label="Quads &amp; Deltoids" width="{{ 132 }}" hint-size="132px,26px"></x-import>
+</x-import>
+</x-import>
+</div>
+<x-import component-from-global-scope="Ds5071DesignSystem_2d9879.ToolRail" items="{{ tools }}" active="{{ tool }}" onSelect="{{ selectTool }}" hint-size="100%,88px"></x-import>
+</div>
+</div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:460,&quot;height&quot;:900},&quot;projectName&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Push session&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;showKeyframe&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
+class Component extends DCLogic {
+  state = { playing: false, tool: 'edit' };
+  renderVals() {
+    const all = [
+      { id: 'edit', icon: 'scissors', label: 'Edit' },
+      { id: 'audio', icon: 'music', label: 'Audio' },
+      { id: 'text', icon: 'type', label: 'Text' },
+      { id: 'filter', icon: 'contrast', label: 'Filter' },
+      { id: 'transition', icon: 'shuffle', label: 'Transition' },
+      { id: 'sticker', icon: 'sparkles', label: 'Effects' },
+      { id: 'keyframe', icon: 'diamond', label: 'Keyframe' },
+    ];
+    return {
+      projectName: this.props.projectName ?? 'Push session',
+      playing: this.state.playing,
+      tool: this.state.tool,
+      tools: this.props.showKeyframe === false ? all.filter(t => t.id !== 'keyframe') : all,
+      togglePlay: () => this.setState(s => ({ playing: !s.playing })),
+      selectTool: id => this.setState({ tool: id }),
+      noop: () => {},
+    };
+  }
+}
+</script>
+</body>
+</html>

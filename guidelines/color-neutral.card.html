@@ -1,0 +1,18 @@
+<!-- @dsCard group="Colors" viewport="700x120" name="Neutral Ramp" subtitle="Charcoal grays, 0–950" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;padding:20px;background:var(--bg);}
+  .ramp{display:flex;gap:6px;}
+  .s{flex:1;}
+  .c{height:56px;border-radius:var(--radius-sm);border:1px solid var(--border);}
+  .l{font:var(--fw-bold) var(--fs-3xs)/1 var(--font-mono);color:var(--text-subtle);margin-top:7px;text-align:center;}
+</style></head>
+<body>
+  <div class="ramp" id="r"></div>
+  <script>
+    const ramp=[['0','#FFFFFF'],['50','#F6F6F5'],['100','#EDEDEC'],['200','#DCDCDA'],['300','#C0C0BE'],['400','#9C9C99'],['500','#767674'],['600','#575755'],['700','#3D3D3B'],['800','#2A2A28'],['900','#1A1A19'],['950','#0E0E0D']];
+    document.getElementById('r').innerHTML=ramp.map(([k,v])=>`<div class="s"><div class="c" style="background:${v}"></div><div class="l">${k}</div></div>`).join('');
+  </script>
+</body></html>
