@@ -4,7 +4,7 @@
 Usage: python3 scripts/sync.py <folder holding the live page's project/ files>
 
 Replaces everything that comes from the page. Leaves src/, scripts/,
-styles.css and .gitignore alone.
+site/, index.html, styles.css and .gitignore alone.
 """
 import json, re, shutil, sys
 from pathlib import Path
@@ -16,7 +16,8 @@ for need in ("README.md", "components/bundle.js", "components/bundle.css"):
     if not (live / need).is_file():
         sys.exit(f"incomplete export: {need} is missing; nothing changed")
 
-KEEP = {".git", ".gitignore", "src", "scripts", "styles.css"}
+KEEP = {".git", ".gitignore", "src", "scripts", "styles.css",
+        "index.html", "site", ".nojekyll"}
 for p in repo.iterdir():
     if p.name not in KEEP:
         shutil.rmtree(p) if p.is_dir() else p.unlink()
@@ -39,6 +40,19 @@ for p in (repo / "components").glob("*/preview.html"):
     s = p.read_text()
     s = s.replace("<style>", HEAD + "<style>", 1)
     p.write_text(s.replace("<script>", JS + "<script>", 1))
+
+# Component list for the website
+comps = []
+for p in sorted((repo / "components").glob("*/preview.html")):
+    name, first = p.parent.name, p.read_text().split("\n", 1)[0]
+    if name == "Cover":
+        continue
+    group = re.search(r'group="([^"]*)"', first)
+    height = re.search(r"height=(\d+)", first)
+    comps.append({"name": name, "group": group.group(1) if group else "Other",
+                  "height": int(height.group(1)) if height else 120,
+                  "guide": (p.parent / "README.md").is_file()})
+(repo / "site/components.json").write_text(json.dumps(comps, indent=1) + "\n")
 
 # tokens.css
 ref = lambda v: re.sub(r"\{([^}]+)\}", r"var(--\1)", str(v))

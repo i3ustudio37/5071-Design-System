@@ -1,0 +1,242 @@
+[
+ {
+  "name": "AppBar",
+  "group": "App shell",
+  "height": 150,
+  "guide": false
+ },
+ {
+  "name": "Avatar",
+  "group": "Data",
+  "height": 100,
+  "guide": true
+ },
+ {
+  "name": "Badge",
+  "group": "Actions",
+  "height": 80,
+  "guide": true
+ },
+ {
+  "name": "Button",
+  "group": "Actions",
+  "height": 150,
+  "guide": true
+ },
+ {
+  "name": "Card",
+  "group": "Data",
+  "height": 130,
+  "guide": true
+ },
+ {
+  "name": "Checkbox",
+  "group": "Forms",
+  "height": 72,
+  "guide": true
+ },
+ {
+  "name": "Clip",
+  "group": "Editor",
+  "height": 100,
+  "guide": false
+ },
+ {
+  "name": "ColorGrade",
+  "group": "Editor",
+  "height": 300,
+  "guide": false
+ },
+ {
+  "name": "Dialog",
+  "group": "Feedback",
+  "height": 260,
+  "guide": true
+ },
+ {
+  "name": "EmptyState",
+  "group": "App shell",
+  "height": 240,
+  "guide": false
+ },
+ {
+  "name": "ExportProgress",
+  "group": "Editor",
+  "height": 130,
+  "guide": false
+ },
+ {
+  "name": "Field",
+  "group": "Forms",
+  "height": 200,
+  "guide": true
+ },
+ {
+  "name": "Icon",
+  "group": "Brand",
+  "height": 120,
+  "guide": true
+ },
+ {
+  "name": "IconButton",
+  "group": "Actions",
+  "height": 88,
+  "guide": true
+ },
+ {
+  "name": "Input",
+  "group": "Forms",
+  "height": 130,
+  "guide": true
+ },
+ {
+  "name": "IntensitySlider",
+  "group": "Editor",
+  "height": 140,
+  "guide": false
+ },
+ {
+  "name": "ListItem",
+  "group": "Data",
+  "height": 140,
+  "guide": true
+ },
+ {
+  "name": "Logo",
+  "group": "Brand",
+  "height": 120,
+  "guide": true
+ },
+ {
+  "name": "MarkerStrip",
+  "group": "Editor",
+  "height": 120,
+  "guide": false
+ },
+ {
+  "name": "MediaTile",
+  "group": "Editor",
+  "height": 140,
+  "guide": false
+ },
+ {
+  "name": "Playhead",
+  "group": "Editor",
+  "height": 110,
+  "guide": false
+ },
+ {
+  "name": "ProgressRing",
+  "group": "Data",
+  "height": 190,
+  "guide": true
+ },
+ {
+  "name": "PropertyPanel",
+  "group": "Editor",
+  "height": 380,
+  "guide": false
+ },
+ {
+  "name": "Radio",
+  "group": "Forms",
+  "height": 72,
+  "guide": true
+ },
+ {
+  "name": "SegmentedControl",
+  "group": "Navigation",
+  "height": 80,
+  "guide": true
+ },
+ {
+  "name": "Select",
+  "group": "Forms",
+  "height": 90,
+  "guide": true
+ },
+ {
+  "name": "Sheet",
+  "group": "App shell",
+  "height": 260,
+  "guide": false
+ },
+ {
+  "name": "Skeleton",
+  "group": "App shell",
+  "height": 100,
+  "guide": false
+ },
+ {
+  "name": "StatTile",
+  "group": "Data",
+  "height": 100,
+  "guide": true
+ },
+ {
+  "name": "Switch",
+  "group": "Forms",
+  "height": 72,
+  "guide": true
+ },
+ {
+  "name": "TabBar",
+  "group": "App shell",
+  "height": 120,
+  "guide": false
+ },
+ {
+  "name": "Tabs",
+  "group": "Navigation",
+  "height": 80,
+  "guide": true
+ },
+ {
+  "name": "Tag",
+  "group": "Actions",
+  "height": 80,
+  "guide": true
+ },
+ {
+  "name": "TimeRuler",
+  "group": "Editor",
+  "height": 72,
+  "guide": false
+ },
+ {
+  "name": "Timeline",
+  "group": "Editor",
+  "height": 240,
+  "guide": false
+ },
+ {
+  "name": "Toast",
+  "group": "App shell",
+  "height": 90,
+  "guide": false
+ },
+ {
+  "name": "ToolRail",
+  "group": "Editor",
+  "height": 110,
+  "guide": false
+ },
+ {
+  "name": "Track",
+  "group": "Editor",
+  "height": 110,
+  "guide": false
+ },
+ {
+  "name": "Transport",
+  "group": "Editor",
+  "height": 90,
+  "guide": false
+ },
+ {
+  "name": "Waveform",
+  "group": "Editor",
+  "height": 80,
+  "guide": false
+ }
+]
