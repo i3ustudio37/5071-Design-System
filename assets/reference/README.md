@@ -1,0 +1,1 @@
+The client-supplied brand spec sheet: the three brand values (`brand-ink` #1A1A19, `brand-crimson` #DC1045, `brand-white` #FFFFFF) and the square and horizontal logo lockups. Reference only; never place it in product UI.

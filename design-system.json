@@ -1,0 +1,49 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-17T09:45:00Z"
+  },
+  "title": "5071 Design System",
+  "namespace": "Ds5071DesignSystem_2d9879",
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18"
+    },
+    {
+      "name": "react-dom",
+      "version": "18"
+    }
+  ],
+  "sections": {},
+  "groups": [
+    "logo",
+    "reference"
+  ],
+  "assetGroups": {
+    "logo": {
+      "name": "logo",
+      "tile": "m",
+      "order": [],
+      "files": {}
+    },
+    "reference": {
+      "name": "reference",
+      "tile": "l",
+      "order": [],
+      "files": {}
+    }
+  },
+  "blobs": {},
+  "docs": {
+    "sections": []
+  },
+  "lastChange": {
+    "by": "Claude",
+    "at": "2026-11-17T10:40:00Z",
+    "via": "Claude (chat)",
+    "note": "Slate ramp (slate-50\u2026900) and secondary tokens around #7389AE"
+  }
+}

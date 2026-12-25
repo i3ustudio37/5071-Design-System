@@ -1,0 +1,32 @@
+<!-- @dsCard height=288 -->
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<style>
+html,body{margin:0;height:100%;background:var(--bg)}
+.wrap{position:relative;width:960px;height:288px;overflow:hidden;background:var(--bg)}
+svg{position:absolute;inset:0}
+.crimson{fill:var(--brand-crimson)} .deep{fill:var(--crimson-700)} .steel{fill:var(--n-700)} .tint{fill:var(--n-200)}
+.stripe{fill:var(--crimson-700)}
+.name{position:absolute;left:var(--space-8);bottom:var(--space-8);max-width:440px}
+.name h1{font-family:var(--font-display);font-weight:var(--fw-bold);font-size:64px;line-height:.95;letter-spacing:var(--ls-tight);color:var(--text);margin:0}
+.name p{font-family:var(--font-sans);font-size:14px;line-height:1.4;color:var(--text-muted);margin:var(--space-3) 0 0}
+</style></head>
+<body>
+<div class="wrap">
+<svg width="960" height="288" viewBox="0 0 960 288" aria-hidden="true">
+<!-- blocks: brand-crimson 160x288 slab (space-32+space-8), n-700 200x144, crimson-700 120x144, n-200 80x80 (space-20) -->
+<!-- arrangement: one tall crimson slab bleeding top and bottom with satellites stacked to its right, flush modular edges -->
+<!-- pattern: diagonal lane stripes at space-4 pitch, cut into the slab only: sports and engineered, "one decisive crimson accent", motion without glow -->
+<!-- scales: pitch space-4 (16px), stripe width space-2 (8px), square corners (radius-xs omitted: engineered edge) -->
+<defs><clipPath id="slab"><rect x="600" y="0" width="160" height="288"/></clipPath></defs>
+<rect class="crimson" x="600" y="0" width="160" height="288"/>
+<g clip-path="url(#slab)"><rect class="stripe" x="440" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="456" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="472" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="488" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="504" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="520" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="536" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="552" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="568" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="584" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="600" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="616" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="632" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="648" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="664" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="680" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="696" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="712" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="728" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="744" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="760" y="-40" width="8" height="400" transform="skewX(-30)"/><rect class="stripe" x="776" y="-40" width="8" height="400" transform="skewX(-30)"/></g>
+<rect class="steel" x="760" y="0" width="200" height="144"/>
+<rect class="deep" x="760" y="144" width="120" height="144"/>
+<rect class="tint" x="880" y="208" width="80" height="80"/>
+</svg>
+<div class="name"><h1>5071 Design<br>System</h1><p>Dark-first, high-contrast, one decisive crimson accent.</p></div>
+</div>
+</body>
+</html>

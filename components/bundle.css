@@ -1,0 +1,61 @@
+/* 5071 Design System — component stylesheet.
+   Loaded after tokens.css. Holds only what tokens.json cannot: the hosted
+   webfonts, composite type roles, motion, and base defaults. Every colour,
+   size, radius and shadow value lives in tokens.json. */
+
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,300..800;1,400..700&family=Saira+Condensed:wght@500;600;700&family=Saira+SemiCondensed:wght@600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+:root {
+  /* Semantic type roles (composites of the type tokens) */
+  --text-display: var(--fw-bold) var(--fs-5xl)/var(--lh-tight) var(--font-display);
+  --text-h1:      var(--fw-bold) var(--fs-3xl)/var(--lh-snug) var(--font-display);
+  --text-h2:      var(--fw-semibold) var(--fs-2xl)/var(--lh-snug) var(--font-sans);
+  --text-h3:      var(--fw-semibold) var(--fs-xl)/var(--lh-snug) var(--font-sans);
+  --text-body:    var(--fw-regular) var(--fs-md)/var(--lh-relaxed) var(--font-sans);
+  --text-label:   var(--fw-semibold) var(--fs-sm)/var(--lh-normal) var(--font-sans);
+
+  /* Motion — snappy + athletic. No bounce, no long fades. */
+  --dur-fast:   120ms;
+  --dur-base:   180ms;
+  --dur-slow:   280ms;
+  --ease-out:   cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --press-scale: 0.97;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur-base: 0ms; --dur-slow: 0ms; }
+}
+
+/* Base / reset */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: var(--text-body);
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+h1, h2, h3, h4 { margin: 0; color: var(--text); }
+p { margin: 0; }
+a { color: var(--accent); text-decoration: none; transition: color var(--dur-fast) var(--ease-standard); }
+a:hover { color: var(--accent-hover); }
+::selection { background: var(--accent-soft); color: var(--text); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+img { display: block; max-width: 100%; }
+* { scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent; }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pop-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.98); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Type helpers: size and weight come from the type styles in tokens.json */
+.eyebrow { text-transform: uppercase; color: var(--accent); }
+.metric { font-variant-numeric: tabular-nums; }
+.metric-unit { text-transform: uppercase; color: var(--text-muted); }
