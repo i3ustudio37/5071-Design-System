@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"Ds5071DesignSystem_2d9879","components":[{"name":"AppBar","sourcePath":"components/app/AppBar.jsx"},{"name":"EmptyState","sourcePath":"components/app/EmptyState.jsx"},{"name":"Sheet","sourcePath":"components/app/Sheet.jsx"},{"name":"Skeleton","sourcePath":"components/app/Skeleton.jsx"},{"name":"TabBar","sourcePath":"components/app/TabBar.jsx"},{"name":"Toast","sourcePath":"components/app/Toast.jsx"},{"name":"Icon","sourcePath":"components/brand/Icon.jsx"},{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"Badge","sourcePath":"components/core/Badge.jsx"},{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"Avatar","sourcePath":"components/data/Avatar.jsx"},{"name":"Card","sourcePath":"components/data/Card.jsx"},{"name":"ListItem","sourcePath":"components/data/ListItem.jsx"},{"name":"ProgressRing","sourcePath":"components/data/ProgressRing.jsx"},{"name":"StatTile","sourcePath":"components/data/StatTile.jsx"},{"name":"Clip","sourcePath":"components/editor/Clip.jsx"},{"name":"ColorGrade","sourcePath":"components/editor/ColorGrade.jsx"},{"name":"ExportProgress","sourcePath":"components/editor/ExportProgress.jsx"},{"name":"IntensitySlider","sourcePath":"components/editor/IntensitySlider.jsx"},{"name":"MarkerStrip","sourcePath":"components/editor/MarkerStrip.jsx"},{"name":"MediaTile","sourcePath":"components/editor/MediaTile.jsx"},{"name":"Playhead","sourcePath":"components/editor/Playhead.jsx"},{"name":"PropertyPanel","sourcePath":"components/editor/PropertyPanel.jsx"},{"name":"TimeRuler","sourcePath":"components/editor/TimeRuler.jsx"},{"name":"Timeline","sourcePath":"components/editor/Timeline.jsx"},{"name":"ToolRail","sourcePath":"components/editor/ToolRail.jsx"},{"name":"Track","sourcePath":"components/editor/Track.jsx"},{"name":"Transport","sourcePath":"components/editor/Transport.jsx"},{"name":"Waveform","sourcePath":"components/editor/Waveform.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Field","sourcePath":"components/forms/Field.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"SegmentedControl","sourcePath":"components/navigation/SegmentedControl.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/app/AppBar.jsx":"2c03118782c4","components/app/EmptyState.jsx":"13bbcd4e883e","components/app/Sheet.jsx":"8a57a7d6ce96","components/app/Skeleton.jsx":"3316367d994b","components/app/TabBar.jsx":"d85d86904b66","components/app/Toast.jsx":"9fc104409506","components/brand/Icon.jsx":"089cfbc9179b","components/brand/Logo.jsx":"603a6a0837bc","components/core/Badge.jsx":"93677ac1d2b6","components/core/Button.jsx":"a50720068ecc","components/core/IconButton.jsx":"b3553c6e67f7","components/core/Tag.jsx":"29c0c1b4e972","components/data/Avatar.jsx":"f5d6e64c3ad7","components/data/Card.jsx":"85cdaaf7cc2b","components/data/ListItem.jsx":"86c86a8bf67f","components/data/ProgressRing.jsx":"089eff1f3a0c","components/data/StatTile.jsx":"152a0ad17d89","components/editor/Clip.jsx":"7a7e40265eff","components/editor/ColorGrade.jsx":"594d687c5296","components/editor/ExportProgress.jsx":"f2a0f99b8ec6","components/editor/IntensitySlider.jsx":"97c3d31d61f5","components/editor/MarkerStrip.jsx":"b4ea0bcd440a","components/editor/MediaTile.jsx":"bf04b85f48a0","components/editor/Playhead.jsx":"09f144cbcc0b","components/editor/PropertyPanel.jsx":"3ce71bafe3f8","components/editor/TimeRuler.jsx":"3e0545d7c2d1","components/editor/Timeline.jsx":"8a913ddff275","components/editor/ToolRail.jsx":"3be10570e186","components/editor/Track.jsx":"510ceb61ffbc","components/editor/Transport.jsx":"a56c60310307","components/editor/Waveform.jsx":"7ad3e14bbc44","components/feedback/Dialog.jsx":"15fc52f7e12e","components/forms/Checkbox.jsx":"504bb9cdc15d","components/forms/Field.jsx":"4472f293f043","components/forms/Input.jsx":"4c01736d15c3","components/forms/Radio.jsx":"62404063881a","components/forms/Select.jsx":"afb7f6636120","components/forms/Switch.jsx":"03b6c751d670","components/navigation/SegmentedControl.jsx":"6b006797bae0","components/navigation/Tabs.jsx":"ecb0867fe7b3","doc-page.js":"f52ae9c02fca","screens-tools.jsx":"82b5e9d3596a","ui_kits/editor-app/app.jsx":"8a8d2e1800df","ui_kits/editor-app/screens-core.jsx":"301ff2984cca","ui_kits/editor-app/screens-out.jsx":"1f7a74220e79","ui_kits/editor-app/screens-tools.jsx":"18480054a696","ui_kits/editor-app/shell.jsx":"d90e038bfd38","ui_kits/marketing-site/site.jsx":"4a84b2138132","ui_kits/training-app/app.jsx":"143eea144a2b","ui_kits/training-app/screens.jsx":"bdc95554da78"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"Ds5071DesignSystem_2d9879","components":[{"name":"AppBar","sourcePath":"components/app/AppBar.jsx"},{"name":"EmptyState","sourcePath":"components/app/EmptyState.jsx"},{"name":"Sheet","sourcePath":"components/app/Sheet.jsx"},{"name":"Skeleton","sourcePath":"components/app/Skeleton.jsx"},{"name":"TabBar","sourcePath":"components/app/TabBar.jsx"},{"name":"Toast","sourcePath":"components/app/Toast.jsx"},{"name":"Icon","sourcePath":"components/brand/Icon.jsx"},{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"Badge","sourcePath":"components/core/Badge.jsx"},{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"Avatar","sourcePath":"components/data/Avatar.jsx"},{"name":"Card","sourcePath":"components/data/Card.jsx"},{"name":"ListItem","sourcePath":"components/data/ListItem.jsx"},{"name":"ProgressRing","sourcePath":"components/data/ProgressRing.jsx"},{"name":"StatTile","sourcePath":"components/data/StatTile.jsx"},{"name":"Clip","sourcePath":"components/editor/Clip.jsx"},{"name":"ColorGrade","sourcePath":"components/editor/ColorGrade.jsx"},{"name":"ExportProgress","sourcePath":"components/editor/ExportProgress.jsx"},{"name":"IntensitySlider","sourcePath":"components/editor/IntensitySlider.jsx"},{"name":"MarkerStrip","sourcePath":"components/editor/MarkerStrip.jsx"},{"name":"MediaTile","sourcePath":"components/editor/MediaTile.jsx"},{"name":"Playhead","sourcePath":"components/editor/Playhead.jsx"},{"name":"PropertyPanel","sourcePath":"components/editor/PropertyPanel.jsx"},{"name":"TimeRuler","sourcePath":"components/editor/TimeRuler.jsx"},{"name":"Timeline","sourcePath":"components/editor/Timeline.jsx"},{"name":"ToolRail","sourcePath":"components/editor/ToolRail.jsx"},{"name":"Track","sourcePath":"components/editor/Track.jsx"},{"name":"Transport","sourcePath":"components/editor/Transport.jsx"},{"name":"Waveform","sourcePath":"components/editor/Waveform.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Field","sourcePath":"components/forms/Field.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"SegmentedControl","sourcePath":"components/navigation/SegmentedControl.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"},{"name":"SideNav","sourcePath":"components/navigation/SideNav.jsx"}],"sourceHashes":{"components/app/AppBar.jsx":"2c03118782c4","components/app/EmptyState.jsx":"13bbcd4e883e","components/app/Sheet.jsx":"8a57a7d6ce96","components/app/Skeleton.jsx":"3316367d994b","components/app/TabBar.jsx":"d85d86904b66","components/app/Toast.jsx":"9fc104409506","components/brand/Icon.jsx":"089cfbc9179b","components/brand/Logo.jsx":"603a6a0837bc","components/core/Badge.jsx":"93677ac1d2b6","components/core/Button.jsx":"a50720068ecc","components/core/IconButton.jsx":"b3553c6e67f7","components/core/Tag.jsx":"29c0c1b4e972","components/data/Avatar.jsx":"f5d6e64c3ad7","components/data/Card.jsx":"85cdaaf7cc2b","components/data/ListItem.jsx":"86c86a8bf67f","components/data/ProgressRing.jsx":"089eff1f3a0c","components/data/StatTile.jsx":"152a0ad17d89","components/editor/Clip.jsx":"7a7e40265eff","components/editor/ColorGrade.jsx":"594d687c5296","components/editor/ExportProgress.jsx":"f2a0f99b8ec6","components/editor/IntensitySlider.jsx":"97c3d31d61f5","components/editor/MarkerStrip.jsx":"b4ea0bcd440a","components/editor/MediaTile.jsx":"bf04b85f48a0","components/editor/Playhead.jsx":"09f144cbcc0b","components/editor/PropertyPanel.jsx":"3ce71bafe3f8","components/editor/TimeRuler.jsx":"3e0545d7c2d1","components/editor/Timeline.jsx":"8a913ddff275","components/editor/ToolRail.jsx":"3be10570e186","components/editor/Track.jsx":"510ceb61ffbc","components/editor/Transport.jsx":"a56c60310307","components/editor/Waveform.jsx":"7ad3e14bbc44","components/feedback/Dialog.jsx":"15fc52f7e12e","components/forms/Checkbox.jsx":"504bb9cdc15d","components/forms/Field.jsx":"4472f293f043","components/forms/Input.jsx":"4c01736d15c3","components/forms/Radio.jsx":"62404063881a","components/forms/Select.jsx":"afb7f6636120","components/forms/Switch.jsx":"03b6c751d670","components/navigation/SegmentedControl.jsx":"6b006797bae0","components/navigation/Tabs.jsx":"ecb0867fe7b3","doc-page.js":"f52ae9c02fca","screens-tools.jsx":"82b5e9d3596a","ui_kits/editor-app/app.jsx":"8a8d2e1800df","ui_kits/editor-app/screens-core.jsx":"301ff2984cca","ui_kits/editor-app/screens-out.jsx":"1f7a74220e79","ui_kits/editor-app/screens-tools.jsx":"18480054a696","ui_kits/editor-app/shell.jsx":"d90e038bfd38","ui_kits/marketing-site/site.jsx":"4a84b2138132","ui_kits/training-app/app.jsx":"143eea144a2b","ui_kits/training-app/screens.jsx":"bdc95554da78","components/navigation/SideNav.jsx":"05dcdbbbdc54"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -3105,6 +3105,96 @@ function Tabs({
 }
 Object.assign(__ds_scope, { Tabs });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/navigation/Tabs.jsx", error: String((e && e.message) || e) }); }
+
+// components/navigation/SideNav.jsx
+try { (() => {
+function SideNav({
+  items = [],
+  value,
+  onChange,
+  header,
+  // node — usually Logo
+  footer,
+  // node — pinned to the bottom
+  width = 240,
+  label = "Main",
+  // accessible name of the navigation
+  style,
+  ...rest
+}) {
+  const [hover, setHover] = React.useState(null);
+  const groups = [];
+  items.forEach((it) => {
+    if (it && it.items) groups.push(it);
+    else {
+      const last = groups[groups.length - 1];
+      if (last && last.loose) last.items.push(it);
+      else groups.push({ loose: true, items: [it] });
+    }
+  });
+  const row = (raw) => {
+    const it = typeof raw === "string" ? { value: raw, label: raw } : raw;
+    const active = it.value === value;
+    const El = it.href ? "a" : "button";
+    return /* @__PURE__ */ React.createElement("li", { key: it.value, style: { position: "relative" } }, /* @__PURE__ */ React.createElement(
+      El,
+      {
+        href: it.href,
+        type: it.href ? void 0 : "button",
+        "aria-current": active ? "page" : void 0,
+        onClick: () => onChange && onChange(it.value),
+        onMouseEnter: () => setHover(it.value),
+        onMouseLeave: () => setHover(null),
+        style: {
+          display: "flex",
+          alignItems: "center",
+          gap: 10,
+          width: "100%",
+          minHeight: "var(--tap-min)",
+          padding: "0 12px",
+          border: "none",
+          borderRadius: "var(--radius-md)",
+          background: hover === it.value ? "var(--surface-2)" : "transparent",
+          color: active ? "var(--text)" : "var(--text-muted)",
+          font: "var(--fw-semibold) var(--fs-sm)/1.2 var(--font-sans)",
+          textAlign: "left",
+          textDecoration: "none",
+          cursor: "pointer",
+          transition: "background var(--dur-fast) var(--ease-standard), color var(--dur-fast) var(--ease-standard)"
+        }
+      },
+      it.icon && /* @__PURE__ */ React.createElement(__ds_scope.Icon, { name: it.icon, size: 18, color: active ? "var(--accent)" : "currentColor" }),
+      /* @__PURE__ */ React.createElement("span", { style: { minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, it.label)
+    ), /* @__PURE__ */ React.createElement("span", { "aria-hidden": "true", style: {
+      position: "absolute",
+      right: -12,
+      top: 8,
+      bottom: 8,
+      width: 2,
+      background: "var(--accent)",
+      borderRadius: 2,
+      transform: active ? "scaleY(1)" : "scaleY(0)",
+      transition: "transform var(--dur-base) var(--ease-out)"
+    } }));
+  };
+  return /* @__PURE__ */ React.createElement("div", { style: {
+    display: "flex",
+    flexDirection: "column",
+    width,
+    height: "100%",
+    background: "var(--bg)",
+    borderRight: "1px solid var(--border)",
+    ...style
+  }, ...rest }, header && /* @__PURE__ */ React.createElement("div", { style: { padding: "24px 24px 20px" } }, header), /* @__PURE__ */ React.createElement("nav", { "aria-label": label, style: { flex: 1, minHeight: 0, overflowY: "auto", padding: header ? "0 12px 16px" : "16px 12px" } }, groups.map((g, i) => /* @__PURE__ */ React.createElement("div", { key: g.label || i, style: { marginTop: i ? 20 : 0 } }, g.label && /* @__PURE__ */ React.createElement("div", { style: {
+    padding: "8px 12px",
+    font: "var(--fw-bold) var(--fs-3xs)/1 var(--font-mono)",
+    letterSpacing: "var(--ls-widest)",
+    textTransform: "uppercase",
+    color: "var(--text-subtle)"
+  } }, g.label), /* @__PURE__ */ React.createElement("ul", { style: { listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: 2 } }, g.items.map(row))))), footer && /* @__PURE__ */ React.createElement("div", { style: { padding: "16px 12px", borderTop: "1px solid var(--border)" } }, footer));
+}
+Object.assign(__ds_scope, { SideNav });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/navigation/SideNav.jsx", error: String((e && e.message) || e) }); }
 
 // doc-page.js
 try { (() => {
@@ -7719,5 +7809,7 @@ __ds_ns.Switch = __ds_scope.Switch;
 __ds_ns.SegmentedControl = __ds_scope.SegmentedControl;
 
 __ds_ns.Tabs = __ds_scope.Tabs;
+
+__ds_ns.SideNav = __ds_scope.SideNav;
 
 })();

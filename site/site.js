@@ -64,7 +64,7 @@
   };
 
   const cover = () => { const c = $('.cover'); if (!c) return; const k = c.clientWidth / 960; c.firstChild.style.transform = `scale(${k})`; c.style.height = 288 * k + 'px'; };
-  const paint = (f) => { try { f.contentDocument.documentElement.dataset.theme = f.title.startsWith('Logo ') ? 'dark' : theme(); } catch (e) {} };
+  const paint = (f) => { try { f.contentDocument.documentElement.dataset.theme = /^(Logo|SideNav) /.test(f.title) ? 'dark' : theme(); } catch (e) {} };
   const fit = (f) => { try { const r = f.contentDocument.getElementById('root'); if (r) f.style.height = Math.max(parseInt(f.style.height), r.scrollHeight + 40) + 'px'; } catch (e) {} };
   let run = 0, current = 'overview', islands = [];
   async function show(keep) {
@@ -78,19 +78,27 @@
     scrollTo(0, keep ? y : 0);
   }
   // Everything interactive around the content is a component from the system itself
-  function Top() {
-    React.useEffect(() => {
-      const nav = $('#top nav'), i = Object.keys(views).indexOf(current);
-      nav.querySelectorAll('button').forEach((b, n) => n === i ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
-      const b = nav.querySelectorAll('button')[i]; nav.scrollLeft = b.offsetLeft - (nav.clientWidth - b.offsetWidth) / 2;
+  const GROUPS = [['設計系統', ['overview', 'color', 'type', 'space', 'logo', 'components']], ['文件', ['spec', 'guide']]];
+  const wide = matchMedia('(min-width: 861px)');
+  let drawer = false;
+  function setDrawer(v) { drawer = v; chrome(); main.inert = v; if (!v) setTimeout(() => $('#menu')?.focus()); else setTimeout(() => $('#nav [aria-current]')?.focus()); }
+  function Shell() {
+    const dark = theme() === 'dark', tone = dark ? 'white' : 'ink';
+    const logo = h('a', { href: '#overview', 'aria-label': '5071 Design System 首頁', style: { display: 'inline-block' } }, h(N.Logo, { variant: 'horizontal', tone, height: 26 }));
+    const side = h(N.SideNav, {
+      id: 'nav', label: '章節', value: current, header: wide.matches && logo, style: { width: '100%' },
+      onChange: (k) => { if (drawer) setDrawer(false); },
+      items: GROUPS.map(([label, ids]) => ({ label, items: ids.map((value) => ({ value, label: views[value][0], icon: views[value][1], href: '#' + value })) })),
+      footer: h(N.Button, { key: theme(), variant: 'secondary', size: 'md', block: true, iconLeft: dark ? 'sun' : 'moon', onClick: toggle }, dark ? '切換為淺色' : '切換為深色'),
     });
-    const dark = theme() === 'dark';
-    return h('header', { className: 'bar-in' },
-      h('div', { className: 'bar-row' },
-        h('a', { href: '#overview', 'aria-label': '5071 Design System 首頁' }, h(N.Logo, { variant: 'horizontal', tone: dark ? 'white' : 'ink', height: 26 })),
-        h(N.Button, { key: theme(), variant: 'secondary', size: 'sm', iconLeft: dark ? 'sun' : 'moon', onClick: toggle }, dark ? '切換為淺色' : '切換為深色')),
-      h('nav', { 'aria-label': '章節' }, h(N.Tabs, { style: { borderBottom: 0, width: 'max-content' }, value: current, onChange: (k) => { location.hash = k; }, items: Object.entries(views).map(([value, [label, icon]]) => ({ value, label, icon })) })));
+    if (wide.matches) return h('div', { className: 'side' }, side);
+    return h(React.Fragment, null,
+      h('header', { className: 'bar' }, logo, h(N.IconButton, { id: 'menu', key: String(drawer), icon: drawer ? 'x' : 'menu', variant: 'ghost', size: 'lg', 'aria-label': drawer ? '關閉選單' : '開啟選單', 'aria-expanded': drawer, onClick: () => setDrawer(!drawer) })),
+      drawer && h('div', { className: 'scrim', onClick: () => setDrawer(false) }),
+      drawer && h('div', { className: 'drawer' }, side));
   }
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && drawer) setDrawer(false); });
+  wide.addEventListener('change', () => { if (drawer) setDrawer(false); chrome(); });
   function Guide({ name }) {
     const [open, setOpen] = React.useState(false), [html, setHtml] = React.useState('');
     React.useEffect(() => { if (open && !html) text(`components/${name}/README.md`).then((s) => setHtml(md(s)), () => setHtml('<p>說明沒有載入，請重新整理頁面。</p>')); }, [open]);
@@ -109,7 +117,7 @@
         h('p', { className: 'mono' }, f))); });
   }
   const topRoot = ReactDOM.createRoot($('#top')), toastRoot = ReactDOM.createRoot($('#toast'));
-  const chrome = () => topRoot.render(h(Top, { stamp: {} }));
+  const chrome = () => topRoot.render(h(Shell, { stamp: {} }));
   function toggle() {
     root.dataset.theme = theme() === 'dark' ? 'light' : 'dark'; try { localStorage.setItem('5071-theme', theme()); } catch (e) {}
     chrome(); main.querySelectorAll('iframe').forEach(paint); if (current === 'color') show(true);

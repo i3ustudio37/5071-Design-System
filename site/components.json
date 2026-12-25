@@ -162,6 +162,12 @@
   "guide": false
  },
  {
+  "name": "SideNav",
+  "group": "Navigation",
+  "height": 440,
+  "guide": true
+ },
+ {
   "name": "Skeleton",
   "group": "App shell",
   "height": 100,

@@ -1,0 +1,23 @@
+<!-- @dsCard group="Navigation" height=440 -->
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<style>body{margin:0;padding:20px;background:var(--bg)}.box{height:400px;display:inline-flex;border:1px solid var(--border);border-right:0;border-radius:var(--radius-lg) 0 0 var(--radius-lg);overflow:hidden}</style></head>
+<body>
+<div id="root"></div>
+<script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="../bundle.js"></script>
+<script>
+const h = React.createElement, N = window.Ds5071DesignSystem_2d9879;
+function Demo(){const [v,setV]=React.useState('plan');
+ return h('div',{className:'box'},h(N.SideNav,{value:v,onChange:setV,label:'Training',
+  header:h("img",{src:"../../assets/logo/logo-horizontal-white.png",alt:"5071",height:26,style:{height:26}}),
+  items:[
+   {label:'Training',items:[{value:'overview',label:'Overview',icon:'activity'},{value:'plan',label:'Plan',icon:'calendar'},{value:'history',label:'History',icon:'clock'}]},
+   {label:'Account',items:[{value:'settings',label:'Settings',icon:'settings'}]}],
+  footer:h(N.Button,{variant:'ghost',size:'sm',iconLeft:'log-out'},'Log out')}));}
+ReactDOM.createRoot(document.getElementById('root')).render(h(Demo));
+</script>
+</body>
+</html>

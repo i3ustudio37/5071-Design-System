@@ -343,7 +343,7 @@ contract, a `.prompt.md` usage note, and a rendered specimen.
 | `core` | Button, IconButton, Badge, Tag |
 | `forms` | Input, Select, Checkbox, Radio, Switch, Field |
 | `data` | Card, StatTile, ProgressRing, Avatar, ListItem |
-| `navigation` | Tabs, SegmentedControl |
+| `navigation` | SideNav, Tabs, SegmentedControl |
 | `feedback` | Dialog |
 | `app` | AppBar, TabBar, Sheet, Toast, EmptyState, Skeleton — each takes `platform: "ios" \| "android"` |
 | `editor` | Timeline, Track, Clip, Playhead, TimeRuler, Transport, ToolRail, IntensitySlider, ColorGrade, PropertyPanel, MediaTile, Waveform, MarkerStrip, ExportProgress |

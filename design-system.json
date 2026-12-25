@@ -42,8 +42,8 @@
   },
   "lastChange": {
     "by": "Claude",
-    "at": "2026-11-17T10:40:00Z",
+    "at": "2026-12-25T10:50:00Z",
     "via": "Claude (chat)",
-    "note": "Slate ramp (slate-50\u2026900) and secondary tokens around #7389AE"
+    "note": "Added SideNav component"
   }
 }

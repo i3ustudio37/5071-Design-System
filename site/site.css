@@ -1,17 +1,13 @@
 /* Showcase site. Every value comes from the design system's own tokens. */
 :root { --font-sans: Saira, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif; }
-html { scroll-padding-top: 140px; }
+html { scroll-padding-top: var(--space-8); }
+body { display: grid; grid-template-columns: 240px minmax(0, 1fr); min-height: 100vh; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: var(--space-4); top: var(--space-4); z-index: 9; background: var(--bg); padding: var(--space-2) var(--space-3); }
-/* Top bar: the marketing-site header with the Tabs component under it */
-#top { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--border); }
-.bar-in, main { width: 100%; max-width: var(--container); margin: 0 auto; }
-.bar-in { padding: var(--space-4) var(--space-8) 0; }
-.bar-row { display: flex; align-items: center; justify-content: space-between; }
-.bar-in nav { overflow-x: auto; overflow-y: hidden; margin: var(--space-2) calc(-1 * var(--space-3)) 0; scrollbar-width: none; padding-bottom: 1px; }
-.bar-in nav button { white-space: nowrap; flex: 0 0 auto; min-height: var(--tap-min); }
-.bar-in nav button:focus-visible, .ramp button:focus-visible { outline-offset: -4px; }
-main { padding: var(--space-12) var(--space-8) var(--space-24); outline: none; }
+.side { position: sticky; top: 0; height: 100vh; }
+.ramp button:focus-visible { outline-offset: -4px; }
+main { width: 100%; max-width: var(--container); }
+main { padding: var(--space-12) var(--space-12) var(--space-24); outline: none; }
 .lbl { font: var(--fw-bold) var(--fs-2xs)/1 var(--font-mono); letter-spacing: var(--ls-widest); text-transform: uppercase; color: var(--text-subtle); margin-bottom: var(--space-3); }
 main > h1 { font: var(--fw-bold) var(--fs-4xl)/var(--lh-tight) var(--font-display); letter-spacing: var(--ls-tight); }
 .lead { color: var(--text-muted); max-width: 62ch; margin-top: var(--space-3); }
@@ -82,7 +78,12 @@ button.copy:hover { text-decoration: underline; text-underline-offset: 3px; }
 #toast { position: fixed; left: 0; right: 0; bottom: var(--space-8); display: flex; justify-content: center; pointer-events: none; z-index: 9; }
 
 @media (max-width: 860px) {
-  .bar-in { padding: var(--space-3) var(--space-4) 0; }
+  html { scroll-padding-top: 88px; }
+  body { display: block; }
+  #top { position: sticky; top: 0; z-index: 5; }
+  .bar { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; height: 64px; padding: 0 var(--space-2) 0 var(--space-4); background: var(--bg); border-bottom: 1px solid var(--border); }
+  .drawer { position: fixed; z-index: 1; top: 64px; bottom: 0; left: 0; width: min(300px, 84vw); animation: fade-in var(--dur-base) var(--ease-out); }
+  .scrim { position: fixed; inset: 64px 0 0; background: var(--overlay); }
   main { padding: var(--space-8) var(--space-4) var(--space-16); }
   main > h1 { font-size: var(--fs-3xl); }
   .ramp { grid-auto-flow: row; }

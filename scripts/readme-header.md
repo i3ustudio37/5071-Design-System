@@ -9,7 +9,7 @@ This repository is a copy of the live page above, which is the source of truth. 
 | `styles.css` | Link this one file. It loads the tokens, fonts and base styles. |
 | `tokens.json` | Every color, type, spacing, radius and shadow token, with usage notes. |
 | `tokens.css` | The same tokens as CSS custom properties. Generated from `tokens.json`. |
-| `components/bundle.js` | All 40 components on `window.Ds5071DesignSystem_2d9879`. Needs React 18 loaded first. |
+| `components/bundle.js` | All components on `window.Ds5071DesignSystem_2d9879`. Needs React 18 loaded first. |
 | `components/<Name>/` | `preview.html` (open it from a clone or a local server) and, where written, usage rules in `README.md`. |
 | `index.html`, `site/` | The showcase website. It reads the files above, so it updates with every sync. |
 | `src/components/` | Component source (`.jsx`) and prop types (`.d.ts`) that `bundle.js` was built from. |

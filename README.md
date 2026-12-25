@@ -9,7 +9,7 @@ This repository is a copy of the live page above, which is the source of truth. 
 | `styles.css` | Link this one file. It loads the tokens, fonts and base styles. |
 | `tokens.json` | Every color, type, spacing, radius and shadow token, with usage notes. |
 | `tokens.css` | The same tokens as CSS custom properties. Generated from `tokens.json`. |
-| `components/bundle.js` | All 40 components on `window.Ds5071DesignSystem_2d9879`. Needs React 18 loaded first. |
+| `components/bundle.js` | All components on `window.Ds5071DesignSystem_2d9879`. Needs React 18 loaded first. |
 | `components/<Name>/` | `preview.html` (open it from a clone or a local server) and, where written, usage rules in `README.md`. |
 | `index.html`, `site/` | The showcase website. It reads the files above, so it updates with every sync. |
 | `src/components/` | Component source (`.jsx`) and prop types (`.d.ts`) that `bundle.js` was built from. |
@@ -81,8 +81,15 @@ The logo is supplied artwork (`assets/logo/`): never redraw, retrace or approxim
 
 The brand never forks: colour, type, iconography, spacing and the timeline language are identical on iOS and Android. Only the chrome adapts — the app-shell components (`AppBar`, `TabBar`, `Sheet`, `Toast`) take `platform: "ios" | "android"`: 390×844pt with safe-area insets and a `scale(0.97)` press on iOS; 360×800dp edge-to-edge with a state layer and ripple on Android.
 
+## Navigation
+
+- `SideNav` moves between pages on wide screens; group items under mono labels when there are more than five.
+- `Tabs` switches sections within a page; `SegmentedControl` switches views inside a card.
+- `TabBar` is the primary navigation in the iOS and Android apps.
+- The current item is always marked by the `accent` icon and indicator, never by colour of the label alone.
+
 ## Components
 
-All components are on `window.Ds5071DesignSystem_2d9879`: brand (`Logo`, `Icon`), actions (`Button`, `IconButton`, `Badge`, `Tag`), forms (`Input`, `Select`, `Checkbox`, `Radio`, `Switch`, `Field`), data (`Card`, `StatTile`, `ProgressRing`, `Avatar`, `ListItem`), navigation (`Tabs`, `SegmentedControl`), feedback (`Dialog`), app shell (`AppBar`, `TabBar`, `Sheet`, `Toast`, `EmptyState`, `Skeleton`) and the video editor (`Timeline`, `Track`, `Clip`, `Playhead`, `TimeRuler`, `Transport`, `ToolRail`, `IntensitySlider`, `ColorGrade`, `PropertyPanel`, `MediaTile`, `Waveform`, `MarkerStrip`, `ExportProgress`).
+All components are on `window.Ds5071DesignSystem_2d9879`: brand (`Logo`, `Icon`), actions (`Button`, `IconButton`, `Badge`, `Tag`), forms (`Input`, `Select`, `Checkbox`, `Radio`, `Switch`, `Field`), data (`Card`, `StatTile`, `ProgressRing`, `Avatar`, `ListItem`), navigation (`SideNav`, `Tabs`, `SegmentedControl`), feedback (`Dialog`), app shell (`AppBar`, `TabBar`, `Sheet`, `Toast`, `EmptyState`, `Skeleton`) and the video editor (`Timeline`, `Track`, `Clip`, `Playhead`, `TimeRuler`, `Transport`, `ToolRail`, `IntensitySlider`, `ColorGrade`, `PropertyPanel`, `MediaTile`, `Waveform`, `MarkerStrip`, `ExportProgress`).
 
 The full specification is in the **design** section; the original design guide is in the **guide** section.
