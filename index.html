@@ -12,14 +12,13 @@
 </head>
 <body>
 <a class="skip" href="#main">跳到內容</a>
-<header class="side">
-  <a class="brand" href="#overview" aria-label="5071 Design System 首頁"><img id="logo" src="assets/logo/logo-horizontal-white.png" alt="5071" height="28"></a>
-  <nav id="nav" aria-label="章節"></nav>
-  <button id="theme" type="button"></button>
-</header>
+<div id="top"></div>
 <main id="main" tabindex="-1"></main>
 <div id="toast" role="status" aria-live="polite"></div>
 <noscript>這個網站需要 JavaScript 才能顯示內容。</noscript>
+<script src="site/react.production.min.js"></script>
+<script src="site/react-dom.production.min.js"></script>
+<script src="components/bundle.js"></script>
 <script src="site/marked.min.js"></script>
 <script src="site/site.js"></script>
 </body>
